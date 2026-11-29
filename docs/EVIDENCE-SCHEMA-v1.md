@@ -29,7 +29,7 @@ the two drift.
 | `id` | Unique event id |
 | `accountId` | The account whose chain this event belongs to |
 | `actorId` / `actorEmail` | The identity that performed the action |
-| `action` | One of the 680 registered action names (§4) |
+| `action` | One of the 682 registered action names (§4) |
 | `resourceType` / `resourceId` / `resourceName` | What was acted on — one of 171 registered resource types (§5) |
 | `before` / `after` | Resource state before/after, when captured |
 | `metadata` | Action-specific context. One key is RESERVED and server-stamped: `metadata.build` — see below |
@@ -115,7 +115,7 @@ its record.
 
 A dated deferral is a decision; an undated one is a default. This one is dated.
 
-## 4. Action vocabulary (680 actions, grouped by prefix)
+## 4. Action vocabulary (682 actions, grouped by prefix)
 
 - **`account.*`** (35): `account.approval_gate_email_changed` · `account.brand_voice_deleted` · `account.brand_voice_updated` · `account.budget_ceiling_breached` · `account.budget_override_set` · `account.budget_paused` · `account.budget_resumed` · `account.cascade_cleanup` · `account.ceiling_breached` · `account.data_exported` · `account.default_locale_changed` · `account.deleted` · `account.deletion_cancelled` · `account.deletion_confirmed` · `account.deletion_executed` · `account.deletion_requested` · `account.department_brand_voice_deleted` · `account.department_brand_voice_updated` · `account.domain_config_deleted` · `account.domain_config_updated` · `account.managed_agent_ai_disclosure_changed` · `account.mfa_required_disabled` · `account.mfa_required_enabled` · `account.migrated_to_portal` · `account.model_config_changed` · `account.plan_changed` · `account.renamed` · `account.saml_config_deleted` · `account.saml_config_updated` · `account.security_preset_applied` · `account.sharing_settings_updated` · `account.sso_connection_tested` · `account.user_auto_joined` · `account.vertical_changed` · `account.voice_ai_disclosure_changed`
 - **`account_gate.*`** (4): `account_gate.disabled` · `account_gate.fired` · `account_gate.registered` · `account_gate.updated`
@@ -139,7 +139,7 @@ A dated deferral is a decision; an undated one is a default. This one is dated.
 - **`ap_rules.*`** (1): `ap_rules.updated`
 - **`ap_vendor.*`** (4): `ap_vendor.bank_verified` · `ap_vendor.created` · `ap_vendor.remit_accepted` · `ap_vendor.updated`
 - **`appointment.*`** (6): `appointment.cancelled` · `appointment.created` · `appointment.marked_no_show` · `appointment.modified` · `appointment.reminder_sent` · `appointment.rescheduled`
-- **`approval.*`** (7): `approval.approved` · `approval.auto_approved` · `approval.escalated` · `approval.reassigned` · `approval.rejected` · `approval.reminded` · `approval.requested`
+- **`approval.*`** (8): `approval.approved` · `approval.auto_approved` · `approval.decision_refused` · `approval.escalated` · `approval.reassigned` · `approval.rejected` · `approval.reminded` · `approval.requested`
 - **`audit.*`** (1): `audit.exported`
 - **`audit_chain.*`** (2): `audit_chain.break_acknowledged` · `audit_chain.resigned`
 - **`auth.*`** (3): `auth.login_failed` · `auth.mfa_failed` · `auth.session_idle_timeout`
@@ -241,7 +241,7 @@ A dated deferral is a decision; an undated one is a default. This one is dated.
 - **`playbook.*`** (5): `playbook.created` · `playbook.deleted` · `playbook.forked` · `playbook.installed` · `playbook.updated`
 - **`policy_rule.*`** (4): `policy_rule.disabled` · `policy_rule.promoted` · `policy_rule.registered` · `policy_rule.updated`
 - **`policy_violation.*`** (1): `policy_violation.detected`
-- **`portal.*`** (3): `portal.report_delivered` · `portal.service_activated` · `portal.service_deactivated`
+- **`portal.*`** (4): `portal.report_delivered` · `portal.service_activated` · `portal.service_deactivated` · `portal.shadow_digest_sent`
 - **`portfolio.*`** (5): `portfolio.account_added` · `portfolio.account_removed` · `portfolio.created` · `portfolio.deleted` · `portfolio.updated`
 - **`prompt_fragment.*`** (3): `prompt_fragment.created` · `prompt_fragment.deleted` · `prompt_fragment.updated`
 - **`psa.*`** (8): `psa.bulk_operation` · `psa.config_saved` · `psa.note_added` · `psa.ticket_created` · `psa.ticket_updated` · `psa.time_entry_created` · `psa.tool_called` · `psa.webhook_received`
