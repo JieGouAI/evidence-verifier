@@ -4,7 +4,7 @@
 
 # Audit Coverage Census — public summary
 
-**Regenerated 2026-11-27** from the internal scan; the internal scan may be newer than this
+**Regenerated 2026-12-10** from the internal scan; the internal scan may be newer than this
 public copy. This mirror is synced from the monorepo after each regeneration (its
 `evidence-verifier-oss-sync` step), so any lag here is the interval between a regeneration and
 its sync — never a hand edit, which the monorepo's drift gate forbids.
@@ -23,13 +23,13 @@ scan — not proven-unaudited.** Dynamic imports and aliased calls are invisible
 
 | Measure | Count |
 |---|---|
-| Server modules scanned | 1118 |
-| Modules in the audited closure | 496 |
-| API route handlers | 1151 |
+| Server modules scanned | 1122 |
+| Modules in the audited closure | 498 |
+| API route handlers | 1155 |
 | audited-direct | 233 |
-| audited-via-module | 882 |
+| audited-via-module | 886 |
 | none-visible | 36 |
-| Mutation routes (POST/PUT/DELETE/PATCH) | 807 |
+| Mutation routes (POST/PUT/DELETE/PATCH) | 811 |
 | **Mutation routes with no visible audit path (the ratchet)** | **0** |
 | Declared exemptions (reviewed, reasons published below) | 17 |
 
