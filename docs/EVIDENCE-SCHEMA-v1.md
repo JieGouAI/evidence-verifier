@@ -73,7 +73,10 @@ the two drift.
   history renumbered and re-sealed wholesale by a modified sealer does not, because it is internally
   consistent by construction. What bounds this is external and partial: every head already written
   to the write-once anchor store pins the history that preceded it, so the exposure is the window
-  since the last anchor rather than the whole chain. A counter the operator's application can
+  since the last anchor rather than the whole chain. *Measured 2026-12-11:* the seal job runs every
+  10 minutes and writes a signed anchor each cycle (144 of 144 cycles over the preceding 24 hours),
+  so that window is about 10 minutes plus the seal's own runtime; verifiers compare against the
+  immutable per-anchor objects, not a mutable latest pointer (GAP-096, 2026-12-11). A counter the operator's application can
   neither advance nor reset would close it; this format does not have one. (Roadmap R5. Reported by
   Andrey Lazarev, TactiQ AI, 2026-09-03, from the published spec and the public verifier
   source; the anchor-comparison correction in §7 is his too, found by running the verifier.)
